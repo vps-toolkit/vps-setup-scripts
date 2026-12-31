@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "requiresRoot": true,
+  "parameters": [],
+  "retrySafe": false,
+  "changes": [
+    "WireGuard UDP 443 · WSS TCP 443 · Xray VLESS TCP 80 · systemd 249+ · Debian 12/13, Ubuntu · x86_64, arm64.",
+    "Все три режима устанавливаются вместе на выделенный VPS с публичным IPv4. / All three modes install together on a dedicated VPS with public IPv4.",
+    "Пакеты, ключи, сертификаты, службы, IPv4 forwarding, NAT, iptables и правила UFW. / Packages, keys, certificates, services, IPv4 forwarding, NAT, iptables and UFW rules.",
+    "Релей Peakveil Lab и Xray 26.12.22 с проверкой SHA-256. / Peakveil Lab relay and Xray 26.12.22 verified by SHA-256.",
+    "Профили / Profiles · /root/peakveil/clients/{wg,wss,vless}.conf"
+  ]
+}

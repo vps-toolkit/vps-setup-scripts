@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "requiresRoot": true,
+  "parameters": [],
+  "retrySafe": false,
+  "rebootRequiredExitCode": 75,
+  "changes": [
+    "AmneziaWG 2.0 · bivlked 6.8.0 · UDP 51820 · Debian 12/13, Ubuntu · x86_64, arm64.",
+    "Обновление пакетов, сборка модуля ядра, ключи, маршруты и сетевой экран. / Package updates, kernel module build, keys, routing and firewall changes.",
+    "Только для выделенного VPS с публичным IPv4. До двух перезагрузок по решению владельца. / Dedicated VPS with public IPv4 only. Up to two reboots by the owner.",
+    "Профиль / Profile · /root/awg/clients/my_laptop.conf"
+  ]
+}
