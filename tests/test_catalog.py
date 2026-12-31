@@ -15,7 +15,7 @@ class Catalog(unittest.TestCase):
         for name in ("install-wireguard-suite.sh", "install-amneziawg.sh"):
             body = (ROOT / name).read_text()
             subprocess.run(["bash", "-n", str(ROOT / name)], check=True)
-            meta = json.loads((ROOT / (name + ".peakveil.json")).read_text())
+            meta = json.loads((ROOT / (name + ".manifest.json")).read_text())
             self.assertEqual(meta["schema"], 1)
             self.assertEqual(meta["parameters"], [])
             self.assertIs(meta["requiresRoot"], True)

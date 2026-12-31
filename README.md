@@ -13,7 +13,7 @@ The three WireGuard transports share one backend. WSS and VLESS use the included
 
 ## Before running
 
-Use a dedicated test VPS with a directly assigned public IPv4, a backup and access to a recovery console. Review the chosen script, its sidecar and the pinned dependencies. Installation can change packages, kernel modules, routing, services and firewall rules, interrupt connections and require recovery. Check your hosting firewall separately. Do not send anyone generated profiles or logs containing credentials.
+Use a dedicated test VPS with a directly assigned public IPv4, a backup and access to a recovery console. Review the chosen script, its accompanying `*.sh.manifest.json` file and the pinned dependencies. Installation can change packages, kernel modules, routing, services and firewall rules, interrupt connections and require recovery. Check your hosting firewall separately. Do not send anyone generated profiles or logs containing credentials.
 
 The target is Debian 12/13 or Ubuntu on x86_64 or arm64, with systemd, Python 3, CA certificates and package repositories. The suite needs systemd 249+, Python 3.8+, kernel WireGuard support, free ports and an unused 10.73.74.0/24 subnet. The AmneziaWG installer additionally checks OS and kernel compatibility. Some versions or virtualization environments will be rejected.
 
