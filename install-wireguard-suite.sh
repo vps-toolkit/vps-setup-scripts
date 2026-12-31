@@ -311,7 +311,7 @@ archive="/run/pvlab-$digest.tgz"
 if (( automatic )); then
     archive="$work/relay.tgz"
     printf 'Verifying relay package for %s\n' "$arch"
-    url="https://raw.githubusercontent.com/RomanAVolodin/vps-setup-scripts/96e63e38fca64aa31079c93d30fa78cf639463fd/dist/relay-$arch.tgz"
+    url="https://raw.githubusercontent.com/vps-toolkit/vps-setup-scripts/96e63e38fca64aa31079c93d30fa78cf639463fd/dist/relay-$arch.tgz"
     python3 -I - "$url" "$archive" <<'DOWNLOAD'
 import sys, urllib.request
 class Strict(urllib.request.HTTPRedirectHandler):
