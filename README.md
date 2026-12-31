@@ -1,4 +1,4 @@
-# Peakveil Lab • VPS scripts
+# VPS setup scripts
 
 Public, experimental server installers maintained by Peakveil Lab. You can review and run the Bash files without a Peakveil account or app. Both installers act directly on the selected Linux server as root. No Mac or mobile client, server credentials, private keys or user profiles are part of this repository.
 
