@@ -1,0 +1,6 @@
+{
+  "log": {"loglevel":"none","access":"none","error":"none"},
+  "inbounds":[{"listen":"127.0.0.1","port":31833,"protocol":"vless","settings":{"clients":[{"id":"LAB_UUID"}],"decryption":"none"},"streamSettings":{"network":"tcp","security":"none"}}],
+  "routing":{"domainStrategy":"AsIs","rules":[{"type":"field","network":"udp","ip":["10.77.44.2/32"],"port":51828,"outboundTag":"local-wg"}]},
+  "outbounds":[{"tag":"reject","protocol":"blackhole","settings":{}},{"tag":"local-wg","protocol":"freedom","settings":{"redirect":"127.0.0.1:443","firewall":[{"action":"allow","network":"udp","ip":["127.0.0.1/32"],"port":443},{"action":"block"}]}}]
+}

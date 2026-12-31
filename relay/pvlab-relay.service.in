@@ -1,0 +1,33 @@
+[Unit]
+Description=Peakveil Lab mutual TLS bridge for WireGuard
+After=network-online.target wg-quick@pvlab.service pvlab-xray.service
+Wants=network-online.target wg-quick@pvlab.service pvlab-xray.service
+[Service]
+DynamicUser=yes
+User=pvlab-relay
+LoadCredential=ca.crt:/etc/peakveil-lab/ca.crt
+LoadCredential=server.crt:/etc/peakveil-lab/server.crt
+LoadCredential=server.key:/etc/peakveil-lab/server.key
+LoadCredential=client.crt:/etc/peakveil-lab/client.crt
+LoadCredential=vless.id:/etc/peakveil-lab/vless.id
+WorkingDirectory=%d
+ExecStart=/usr/local/lib/peakveil-lab/relay-linux 192.0.2.1
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+UMask=0077
+Restart=on-failure
+RestartSec=5
+LimitCORE=0
+MemoryMax=128M
+TasksMax=64
+[Install]
+WantedBy=multi-user.target
